@@ -1,0 +1,20 @@
+name: "💡 Idea / Գաղափար / Идея"
+description: "Suggest a feature / Առաջարկիր նոր հնարավորություն / Предложи новую функцию"
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: pomysl
+    attributes:
+      label: "Your idea / Քո գաղափարը / Твоя идея"
+      description: "Check TODO.md first, it may already be planned. / Նախ նայիր TODO.md-ն։ / Сначала посмотри TODO.md, возможно, это уже в планах."
+    validations:
+      required: true
+  - type: textarea
+    id: po_co
+    attributes:
+      label: "Why would it be good? / Ինչո՞ւ է պետք / Зачем это нужно?"
+  - type: textarea
+    id: przyklad
+    attributes:
+      label: "Photo or example / Նկար կամ օրինակ / Фото или пример"
