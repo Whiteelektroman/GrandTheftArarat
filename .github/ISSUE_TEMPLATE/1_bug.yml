@@ -1,0 +1,41 @@
+name: "🐞 Bug / Սխալ / Ошибка"
+description: "Something is broken / Ինչ-որ բան չի աշխատում / Что-то сломано"
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: co
+    attributes:
+      label: "What happened? / Ի՞նչ պատահեց / Что случилось?"
+      description: "Write in English, Armenian or Russian. / Գրիր անգլերեն, հայերեն կամ ռուսերեն։ / Пиши на английском, армянском или русском."
+    validations:
+      required: true
+  - type: textarea
+    id: kroki
+    attributes:
+      label: "How to repeat it? / Ինչպե՞ս կրկնել / Как повторить?"
+      placeholder: "1. … 2. … 3. …"
+  - type: input
+    id: gdzie
+    attributes:
+      label: "Where on the map? / Քարտեզի ո՞ր մասում / Где на карте?"
+      description: "Street or place / Փողոց կամ վայր / Улица или место"
+  - type: textarea
+    id: zrzut
+    attributes:
+      label: "Screenshot or video / Նկար կամ տեսանյութ / Скриншот или видео"
+      description: "Drag the file here / Քաշիր ֆայլն այստեղ / Перетащи файл сюда"
+  - type: dropdown
+    id: system
+    attributes:
+      label: "System / Համակարգ / Система"
+      options: ["Windows", "Android"]
+    validations:
+      required: true
+  - type: input
+    id: wersja
+    attributes:
+      label: "Game version / Խաղի տարբերակը / Версия игры"
+      placeholder: "0.1.0"
+    validations:
+      required: true
